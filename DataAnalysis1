@@ -1,4 +1,7 @@
 import numpy as np
 import pandas as pd
 
-data = pd.read_csv()
+data = pd.read_csv("FAF6.0_State.csv")
+data_slice = data[0:10]
+print(data_slice)
+print(data.columns)
